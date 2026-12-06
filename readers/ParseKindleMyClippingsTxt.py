@@ -112,7 +112,8 @@ _LOCATION_REGEX = {
            r"\sPos\.\s*%s"),
     'es': (r"\sPosición\s*%s",
            r"\sposición\s*%s",),
-    'fr': (r"\sEmplacement\s*%s",),
+    'fr': (r"\sEmplacement\s*%s",
+           r"\ʼEmplacement\s*%s",),
     'it': (r"\sPosizione\s*%s",
            r"\sposizione\s*%s",),
     'jp': (r"\s位置No.\s*%s",),
@@ -659,7 +660,7 @@ text = ''
         print("Test: basic French")
         _testParse(
 """Willkommen Axel  
-- Votre surlignement Emplacement 12-12 | Ajouté le vendredi 26 avril 2013 à 00:18:27
+- Votre surlignement à lʼemplacement 12-12 | Ajouté le vendredi 26 avril 2013 à 00:18:27
 
 Lesen beginnen.
 ==========
