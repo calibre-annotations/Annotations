@@ -472,7 +472,7 @@ if __name__ == '__main__':
         print("Test: empty")
         _testParse(
 b"",
-b"""
+"""
 """)
 
         # basic English
@@ -500,7 +500,7 @@ The Valley of the Moon (Jack London)
 song
 ==========
 """,
-"""
+r"""
 ordernr = 0
 language = 'en'
 kind = 'highlight'
@@ -566,7 +566,7 @@ Notiz Zeile 1
 Zeile 2
 ==========
 """.encode(),
-"""
+r"""
 ordernr = 0
 language = 'de'
 kind = 'highlight'
@@ -581,8 +581,8 @@ text = '00:43:51'
 ordernr = 1
 language = 'de'
 kind = 'bookmark'
-title = 'The Caf\xc3\xa9'
-author = 'Hans Gl\xc3\xbcck'
+title = 'The Café'
+author = 'Hans Glück'
 begin = 3393
 end = 3393
 page = 222
@@ -635,8 +635,8 @@ text = 'note'
 ordernr = 1
 language = 'es'
 kind = 'note'
-title = 'The Caf\xc3\xa9'
-author = 'Hans Gl\xc3\xbcck'
+title = 'The Café'
+author = 'Hans Glück'
 begin = 3394
 end = 3394
 page = 222
@@ -646,8 +646,8 @@ text = 'es'
 ordernr = 2
 language = 'es'
 kind = 'bookmark'
-title = 'The Caf\xc3\xa9'
-author = 'Hans Gl\xc3\xbcck'
+title = 'The Café'
+author = 'Hans Glück'
 begin = 3393
 end = 3393
 page = 222
@@ -688,8 +688,8 @@ text = 'Lesen beginnen.'
 ordernr = 1
 language = 'fr'
 kind = 'note'
-title = 'Le Caf\xc3\xa9'
-author = 'J. Garc\xcc\xa7on'
+title = 'Le Café'
+author = 'J. Garçon'
 begin = 3394
 end = 3394
 page = 222
@@ -699,8 +699,8 @@ text = 'fr note'
 ordernr = 2
 language = 'fr'
 kind = 'bookmark'
-title = 'The Caf\xc3\xa9'
-author = 'Hans Gl\xc3\xbcck & J. Garc\xcc\xa7on'
+title = 'The Café'
+author = 'Hans Glück & J. Garçon'
 begin = 3393
 end = 3393
 page = 222
@@ -741,8 +741,8 @@ text = 'Wir freuen uns'
 ordernr = 1
 language = 'it'
 kind = 'note'
-title = 'The Caf\xc3\xa9'
-author = 'Hans Gl\xc3\xbcck'
+title = 'The Café'
+author = 'Hans Glück'
 begin = 3395
 end = 3395
 page = 222
@@ -752,8 +752,8 @@ text = 'it'
 ordernr = 2
 language = 'it'
 kind = 'bookmark'
-title = 'The Caf\xc3\xa9'
-author = 'Hans Gl\xc3\xbcck'
+title = 'The Café'
+author = 'Hans Glück'
 begin = 3393
 end = 3393
 page = 222
@@ -784,8 +784,8 @@ r"""
 ordernr = 0
 language = 'jp'
 kind = 'highlight'
-title = 'The Caf\xc3\xa9'
-author = 'Hans Gl\xc3\xbcck'
+title = 'The Café'
+author = 'Hans Glück'
 begin = 3396
 end = 3396
 page = 222
@@ -795,7 +795,7 @@ text = 'CHAPTER'
 ordernr = 1
 language = 'jp'
 kind = 'note'
-title = '\xe3\x83\x9e\xe3\x82\xa4\xe3\x82\xaf\xe3\x83\xaa\xe3\x83\x83\xe3\x83\x94\xe3\x83\xb3\xe3\x82\xb0'
+title = 'マイクリッピング'
 author = None
 begin = 3
 end = 3
@@ -806,7 +806,7 @@ text = 'Japanese'
 ordernr = 2
 language = 'jp'
 kind = 'bookmark'
-title = '\xe3\x83\x9e\xe3\x82\xa4\xe3\x82\xaf\xe3\x83\xaa\xe3\x83\x83\xe3\x83\x94\xe3\x83\xb3\xe3\x82\xb0'
+title = 'マイクリッピング'
 author = None
 begin = 1
 end = 1
@@ -838,8 +838,8 @@ r"""
 ordernr = 0
 language = 'pt'
 kind = 'highlight'
-title = 'The Caf\xc3\xa9'
-author = 'Hans Gl\xc3\xbcck'
+title = 'The Café'
+author = 'Hans Glück'
 begin = 3396
 end = 3396
 page = 222
@@ -860,8 +860,8 @@ text = 'po br note'
 ordernr = 2
 language = 'pt'
 kind = 'bookmark'
-title = 'The Caf\xc3\xa9'
-author = 'Hans Gl\xc3\xbcck'
+title = 'The Café'
+author = 'Hans Glück'
 begin = 3393
 end = 3393
 page = 222
@@ -891,8 +891,8 @@ r"""
 ordernr = 0
 language = 'ch'
 kind = 'highlight'
-title = 'The Caf\xc3\xa9'
-author = 'Hans Gl\xc3\xbcck'
+title = 'The Café'
+author = 'Hans Glück'
 begin = 3397
 end = 3397
 page = 222
@@ -902,8 +902,8 @@ text = 'CHAPTER'
 ordernr = 1
 language = 'ch'
 kind = 'note'
-title = 'The Caf\xc3\xa9'
-author = 'Hans Gl\xc3\xbcck'
+title = 'The Café'
+author = 'Hans Glück'
 begin = 3397
 end = 3397
 page = 222
@@ -913,7 +913,7 @@ text = 'ch'
 ordernr = 2
 language = 'ch'
 kind = 'bookmark'
-title = '\xe6\x88\x91\xe7\x9a\x84\xe5\x89\xaa\xe8\xb4\xb4'
+title = '我的剪贴'
 author = None
 begin = 8
 end = 8
@@ -962,7 +962,7 @@ begin = 143
 end = 146
 page = None
 time = datetime.datetime(2012, 7, 6, 7, 37, 42)
-text = 'Without wanting to resort to slogans and clich\xc3\xa9s'
+text = 'Without wanting to resort to slogans and clichés'
 ----------
 ordernr = 2
 language = 'en'
